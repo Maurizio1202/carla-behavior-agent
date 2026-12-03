@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
+# simulation outputs and logs
+*.log
+*.txt
+results/
+outputs/
+*.json.bak
